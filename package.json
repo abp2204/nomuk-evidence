@@ -1,0 +1,11 @@
+{
+  "name": "nomuk-evidence-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/app.js --bundle --format=iife --target=es2020 --legal-comments=none --outfile=app.bundle.js",
+    "test": "node --test tests/evidence.test.mjs"
+  },
+  "devDependencies": { "esbuild": "0.28.2" }
+}

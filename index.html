@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#173e38" />
+    <meta
+      name="description"
+      content="Compare three synthetic math practice records and see how Nomuk changes its interpretation as evidence arrives."
+    />
+    <title>Nomuk — Fraction evidence lab</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.bundle.js"></script>
+  
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nomuk | Same score, different evidence">
+<meta property="og:description" content="Change the prerequisite evidence behind a student&#x27;s fraction errors and see the tutor&#x27;s next question update.">
+<meta property="og:url" content="https://abp2204.github.io/nomuk-evidence/">
+<meta property="og:image" content="https://abp2204.github.io/nomuk-evidence/media/social-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nomuk | Same score, different evidence">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://abp2204.github.io/nomuk-evidence/">
+</head>
+  <body>
+    <header>
+      <div class="top">
+        <a href="./index.html" class="brand" aria-label="Nomuk home"
+          ><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span
+          >nomuk</a
+        ><span class="product">Evidence lab</span
+        ><span class="synthetic">Synthetic case study</span>
+      </div>
+    </header>
+    <main>
+      <section class="intro">
+        <div class="subject"><span></span>MATH PRACTICE / FRACTIONS</div>
+        <h1>Same score. <em>Different evidence.</em></h1>
+        <p>
+          A learner missed four of five fraction problems. Change what the tutor
+          knows about prerequisite skills and watch the interpretation update.
+        </p>
+      </section>
+      <section class="casebar" aria-labelledby="case-heading">
+        <h2 id="case-heading">Choose the evidence</h2>
+        <div class="switch" role="group" aria-label="Prerequisite evidence">
+          <button data-case="baseline" aria-pressed="true">No checks yet</button
+          ><button data-case="intact" aria-pressed="false">Checks passed</button
+          ><button data-case="missed" aria-pressed="false">
+            Checks missed
+          </button>
+        </div>
+      </section>
+      <div class="board">
+        <section class="record">
+          <div class="blockhead">
+            <div class="over">ATTEMPT RECORD</div>
+            <h2>What the learner tried</h2>
+          </div>
+          <div id="rows"></div>
+          <div class="legend">
+            <span><b class="legendok">✓</b> Correct</span
+            ><span><b class="legendno">×</b> Incorrect</span
+            ><span><b class="legendempty">–</b> No attempt</span>
+          </div>
+        </section>
+        <section class="interpret" aria-live="polite" aria-atomic="true">
+          <div class="over">ENGINE INTERPRETATION</div>
+          <h2 id="interpret-title"></h2>
+          <p id="basis"></p>
+          <div class="next">
+            <div class="over" id="step-label">NEXT PROBE</div>
+            <p id="action"></p>
+          </div>
+        </section>
+      </div>
+      <details id="trace">
+        <summary>
+          <span>Inspect the engine output</span
+          ><span class="detailsign" aria-hidden="true">+</span>
+        </summary>
+        <p>Computed in this browser from the selected attempt record.</p>
+        <pre tabindex="0" id="output"></pre>
+      </details>
+      <footer>
+        <span>Nomuk · Evidence for tutors</span
+        ><a href="https://github.com/abp2204/nomuk-evidence">View source ↗</a>
+      </footer>
+      <noscript
+        >This evidence lab requires JavaScript to run the scoring
+        engine.</noscript
+      >
+    </main>
+  </body>
+</html>
