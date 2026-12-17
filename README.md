@@ -41,3 +41,10 @@ npm run build
 ```
 
 The build writes `app.bundle.js`. Hosting the repository root on any static web server runs the same demo. The local DM Sans and DM Serif Text files include their SIL Open Font Licenses in [fonts/](fonts/).
+
+## Next improvements
+
+- **Larger skill graph.** Extend the prerequisite relationships beyond fractions to the rest of upper elementary and middle school number sense.
+- **Learner explanations as evidence.** Let a tutor attach the learner's spoken or written reasoning to an attempt and show it next to the engine's interpretation.
+- **Adaptive follow-up.** Choose the next prerequisite check from the answers so far instead of a fixed set of six.
+- **Tutor session summary.** Produce a short handoff after each session with what was checked, what held up and what to try next.
